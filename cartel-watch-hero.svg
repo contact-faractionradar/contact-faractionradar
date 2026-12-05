@@ -19,16 +19,16 @@
     .climb, .drop { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1 1; }
     .a { stroke: #e8c06a; }
     .b { stroke: #b98a3a; }
-    .climb { animation: climb 10s ease-in-out infinite; }
-    .drop { animation: drop 10s ease-in-out infinite; }
-    @keyframes climb { 0% { stroke-dashoffset: 1; opacity: 1; } 45% { stroke-dashoffset: 0; } 90% { stroke-dashoffset: 0; opacity: 1; } 97%, 100% { stroke-dashoffset: 0; opacity: 0; } }
-    @keyframes drop { 0%, 60% { stroke-dashoffset: 1; opacity: 1; } 78% { stroke-dashoffset: 0; } 90% { opacity: 1; } 97%, 100% { stroke-dashoffset: 0; opacity: 0; } }
-    .zone { animation: zone 10s ease-in-out infinite; }
-    @keyframes zone { 0%, 30% { opacity: 0; } 45%, 58% { opacity: 1; } 70%, 100% { opacity: 0; } }
-    .verdict { animation: verdict 10s ease-in-out infinite; }
-    @keyframes verdict { 0%, 48% { opacity: 0; } 52%, 90% { opacity: 1; } 97%, 100% { opacity: 0; } }
-    .stamp { transform-box: fill-box; transform-origin: center; animation: stamp 10s ease-out infinite; }
-    @keyframes stamp { 0%, 50% { opacity: 0; transform: rotate(-8deg) scale(1.8); } 54% { opacity: 1; transform: rotate(-8deg) scale(0.94); } 57%, 90% { opacity: 1; transform: rotate(-8deg) scale(1); } 97%, 100% { opacity: 0; transform: rotate(-8deg) scale(1); } }
+    .climb { animation: climb 9s ease-in-out infinite; }
+    .drop { animation: drop 9s ease-in-out infinite; }
+    @keyframes climb { 0% { stroke-dashoffset: 0.55; opacity: 0; } 4% { stroke-dashoffset: 0.5; opacity: 1; } 28% { stroke-dashoffset: 0; } 92% { stroke-dashoffset: 0; opacity: 1; } 98%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+    @keyframes drop { 0%, 38% { stroke-dashoffset: 1; opacity: 1; } 54% { stroke-dashoffset: 0; } 92% { stroke-dashoffset: 0; opacity: 1; } 98%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+    .zone { animation: zone 9s ease-in-out infinite; }
+    @keyframes zone { 0%, 14% { opacity: 0; } 26%, 36% { opacity: 1; } 48%, 100% { opacity: 0; } }
+    .verdict { animation: verdict 9s ease-in-out infinite; }
+    @keyframes verdict { 0%, 29% { opacity: 0; } 32%, 92% { opacity: 1; } 98%, 100% { opacity: 0; } }
+    .stamp { transform-box: fill-box; transform-origin: center; animation: stamp 9s ease-out infinite; }
+    @keyframes stamp { 0%, 31% { opacity: 0; transform: rotate(-8deg) scale(1.8); } 35% { opacity: 1; transform: rotate(-8deg) scale(0.94); } 38%, 92% { opacity: 1; transform: rotate(-8deg) scale(1); } 98%, 100% { opacity: 0; transform: rotate(-8deg) scale(1); } }
     .live { animation: live 1.6s ease-in-out infinite; }
     @keyframes live { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) {

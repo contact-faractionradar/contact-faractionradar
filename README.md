@@ -1,18 +1,12 @@
 <p align="center">
-  <a href="https://www.faractionradar.com"><img src="far-banner.svg" width="100%" alt="FAR Action Radar"></a>
+  <a href="https://github.com/contact-faractionradar/far-cartel-watch"><img src="cartel-watch-hero.svg" width="100%" alt="Cartel Watch: AI liquidity providers drift to the cartel fee; with a slashable bond they price competitively"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/contact-faractionradar/far-cartel-watch"><img src="https://img.shields.io/badge/ETHGlobal-Agentic%20Markets%202026-7b3fe4?style=flat-square" alt="ETHGlobal Agentic Markets"></a>
   <a href="https://contact-faractionradar.github.io/far-cartel-watch/"><img src="https://img.shields.io/badge/live%20demo-cartelwatch.eth-c9983f?style=flat-square" alt="Live demo"></a>
-  <a href="https://www.faractionradar.com"><img src="https://img.shields.io/badge/website-faractionradar.com-14110a?style=flat-square" alt="Website"></a>
+  <a href="https://github.com/contact-faractionradar/far-cartel-watch"><img src="https://img.shields.io/badge/repo-far--cartel--watch-2f8f5b?style=flat-square" alt="Repo"></a>
   <a href="https://x.com/FarActionRadar"><img src="https://img.shields.io/badge/X-@FarActionRadar-14110a?style=flat-square" alt="X"></a>
-</p>
-
-## Now: Cartel Watch
-
-<p align="center">
-  <a href="https://github.com/contact-faractionradar/far-cartel-watch"><img src="cartel-watch-hero.svg" width="100%" alt="Cartel Watch: AI liquidity providers drift to the cartel fee; with a slashable bond they price competitively"></a>
 </p>
 
 **AI liquidity providers on Uniswap v4 form a cartel without talking to each other.** We showed it with a pre-registered experiment on Hedera, tested two hook-level fixes that failed, and found what works: a slashable bond and a public verdict on the agent's ENS name.
