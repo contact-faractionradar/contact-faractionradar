@@ -11,6 +11,10 @@
 
 ## Now: Cartel Watch
 
+<p align="center">
+  <a href="https://github.com/contact-faractionradar/far-cartel-watch"><img src="cartel-watch-hero.svg" width="100%" alt="Cartel Watch: AI liquidity providers drift to the cartel fee; with a slashable bond they price competitively"></a>
+</p>
+
 **AI liquidity providers on Uniswap v4 form a cartel without talking to each other.** We showed it with a pre-registered experiment on Hedera, tested two hook-level fixes that failed, and found what works: a slashable bond and a public verdict on the agent's ENS name.
 
 Our entry for ETHGlobal Agentic Markets (December 2026), built from scratch during the event.
